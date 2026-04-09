@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gabrielle Lash Design - Extensão de cílios premium. Realçando sua beleza natural com técnica e sofisticação.">
+<title>Gabrielle Lash Design | O Olhar que Você Merece</title>
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root {
+--color-bg: #FAF9F6;
+--color-nude: #E6DCCF;
+--color-gold: #C5A059;
+--color-gold-light: #D4AF37;
+--color-text: #1C1C1C;
+--color-text-light: #4A4A4A;
+--font-serif: 'Playfair Display', serif;
+--font-sans: 'Inter', sans-serif;
+--transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: var(--font-sans);
+background-color: var(--color-bg);
+color: var(--color-text);
+line-height: 1.6;
+overflow-x: hidden;
+}
+
+/* Utilitários de Luxo */
+.container {
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 24px;
+}
+
+.section-padding {
+padding: 100px 0;
+}
+
+.fade-in {
+opacity: 0;
+transform: translateY(30px);
+transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* Tipografia Premium */
+h1, h2, h3 {
+font-family: var(--font-serif);
+font-weight: 400;
+line-height: 1.2;
+}
+
+h1 {
+font-size: clamp(2.5rem, 5vw, 4rem);
+letter-spacing: -0.02em;
+}
+
+h2 {
+font-size: clamp(2rem, 4vw, 3rem);
+margin-bottom: 1.5rem;
+color: var(--color-text);
+}
+
+.subtitle {
+font-family: var(--font-sans);
+font-size: 0.85rem;
+text-transform: uppercase;
+letter-spacing: 3px;
+color: var(--color-gold);
+margin-bottom: 1rem;
+display: block;
+}
+
+p {
+font-weight: 300;
+color: var(--color-text-light);
+line-height: 1.8;
+}
+
+/* Botões de Conversão */
+.btn-primary {
+display: inline-flex;
+align-items: center;
+gap: 10px;
+background: linear-gradient(135deg, var(--color-gold) 0%, var(--color-gold-light) 100%);
+color: white;
+padding: 18px 40px;
+border-radius: 50px;
+text-decoration: none;
+font-weight: 500;
+letter-spacing: 1px;
+text-transform: uppercase;
+font-size: 0.85rem;
+transition: var(--transition);
+box-shadow: 0 4px 20px rgba(197, 160, 89, 0.3);
+border: none;
+cursor: pointer;
+}
+
+.btn-primary:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 30px rgba(197, 160, 89, 0.4);
+}
+
+.btn-outline {
+background: transparent;
+border: 1px solid var(--color-text);
+color: var(--color-text);
+box-shadow: none;
+}
+
+.btn-outline:hover {
+background: var(--color-text);
+color: white;
+}
+
+/* Header/Hero */
+.hero {
+min-height: 100vh;
+position: relative;
+display: flex;
+align-items: center;
+justify-content: center;
+overflow: hidden;
+}
+
+.hero-bg {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: linear-gradient(rgba(28, 28, 28, 0.3), rgba(28, 28, 28, 0.4)),
+url('file:///C:/Users/vinig/Downloads/Gemini_Generated_Image_1vekvj1vekvj1vek.png') center/cover;
+z-index: -1;
+}
+
+.hero-content {
+text-align: center;
+color: white;
+max-width: 800px;
+padding: 0 20px;
+z-index: 1;
+}
+
+.hero h1 {
+margin-bottom: 1.5rem;
+text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.hero p {
+font-size: 1.25rem;
+margin-bottom: 2.5rem;
+color: rgba(255,255,255,0.9);
+font-weight: 300;
+}
+
+/* Bio/Autoridade */
+.bio-section {
+background: white;
+}
+
+.bio-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 80px;
+align-items: center;
+}
+
+.bio-image {
+position: relative;
+height: 600px;
+overflow: hidden;
+}
+
+.bio-image img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+filter: grayscale(20%);
+}
+
+.bio-image::after {
+content: '';
+position: absolute;
+top: 20px;
+left: 20px;
+right: -20px;
+bottom: -20px;
+border: 1px solid var(--color-gold);
+z-index: -1;
+}
+
+.bio-content {
+padding: 40px 0;
+}
+
+.signature {
+font-family: var(--font-serif);
+font-style: italic;
+font-size: 1.5rem;
+color: var(--color-gold);
+margin-top: 2rem;
+}
+
+/* Serviços */
+.services {
+background: var(--color-bg);
+}
+
+.services-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 40px;
+margin-top: 60px;
+}
+
+.service-card {
+background: white;
+padding: 40px;
+text-align: center;
+border: 1px solid transparent;
+transition: var(--transition);
+position: relative;
+overflow: hidden;
+}
+
+.service-card::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 3px;
+background: linear-gradient(90deg, var(--color-gold), transparent);
+transform: scaleX(0);
+transition: transform 0.4s ease;
+}
+
+.service-card:hover {
+border-color: var(--color-nude);
+transform: translateY(-5px);
+box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+
+.service-card:hover::before {
+transform: scaleX(1);
+}
+
+.service-icon {
+font-size: 2.5rem;
+color: var(--color-gold);
+margin-bottom: 20px;
+}
+
+.service-card h3 {
+margin-bottom: 15px;
+font-size: 1.5rem;
+}
+
+.price {
+font-family: var(--font-serif);
+font-size: 1.25rem;
+color: var(--color-gold);
+margin-top: 20px;
+display: block;
+}
+
+/* Diferenciais */
+.differentials {
+background: var(--color-text);
+color: white;
+}
+
+.differentials h2 {
+color: white;
+text-align: center;
+}
+
+.diff-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 60px;
+margin-top: 60px;
+text-align: center;
+}
+
+.diff-item i {
+font-size: 2.5rem;
+color: var(--color-gold);
+margin-bottom: 20px;
+display: block;
+}
+
+.diff-item h3 {
+font-size: 1.25rem;
+margin-bottom: 10px;
+color: white;
+}
+
+.diff-item p {
+color: rgba(255,255,255,0.7);
+font-size: 0.95rem;
+}
+
+/* Prova Social */
+.testimonials {
+background: white;
+overflow: hidden;
+}
+
+.carousel {
+display: flex;
+gap: 30px;
+overflow-x: auto;
+scroll-snap-type: x mandatory;
+scroll-behavior: smooth;
+-webkit-overflow-scrolling: touch;
+padding: 40px 20px;
+margin: 0 -20px;
+scrollbar-width: none;
+}
+
+.carousel::-webkit-scrollbar {
+display: none;
+}
+
+.testimonial-card {
+flex: 0 0 350px;
+scroll-snap-align: center;
+background: var(--color-bg);
+padding: 40px;
+border-radius: 4px;
+text-align: center;
+}
+
+.stars {
+color: var(--color-gold);
+margin-bottom: 20px;
+font-size: 0.9rem;
+}
+
+.client-name {
+font-family: var(--font-serif);
+margin-top: 20px;
+color: var(--color-gold);
+}
+
+/* Grid Instagram-style */
+.gallery {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 10px;
+margin-top: 60px;
+}
+
+.gallery-item {
+aspect-ratio: 1;
+overflow: hidden;
+position: relative;
+cursor: pointer;
+}
+
+.gallery-item img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+transition: transform 0.6s ease;
+}
+
+.gallery-item:hover img {
+transform: scale(1.1);
+}
+
+.gallery-overlay {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.5);
+display: flex;
+align-items: center;
+justify-content: center;
+opacity: 0;
+transition: opacity 0.3s ease;
+color: white;
+font-family: var(--font-serif);
+font-size: 1.2rem;
+}
+
+.gallery-item:hover .gallery-overlay {
+opacity: 1;
+}
+
+/* FAQ Accordion */
+.faq {
+background: var(--color-bg);
+}
+
+.accordion {
+max-width: 800px;
+margin: 60px auto 0;
+}
+
+.accordion-item {
+background: white;
+margin-bottom: 15px;
+border-radius: 4px;
+overflow: hidden;
+border: 1px solid var(--color-nude);
+}
+
+.accordion-header {
+padding: 25px 30px;
+cursor: pointer;
+display: flex;
+justify-content: space-between;
+align-items: center;
+transition: background 0.3s ease;
+}
+
+.accordion-header:hover {
+background: rgba(230, 220, 207, 0.2);
+}
+
+.accordion-header h3 {
+font-size: 1.1rem;
+font-weight: 500;
+font-family: var(--font-sans);
+}
+
+.accordion-icon {
+color: var(--color-gold);
+transition: transform 0.3s ease;
+}
+
+.accordion-item.active .accordion-icon {
+transform: rotate(180deg);
+}
+
+.accordion-content {
+max-height: 0;
+overflow: hidden;
+transition: max-height 0.3s ease, padding 0.3s ease;
+padding: 0 30px;
+}
+
+.accordion-item.active .accordion-content {
+max-height: 300px;
+padding: 0 30px 25px;
+}
+
+/* CTA Flutuante WhatsApp */
+.whatsapp-float {
+position: fixed;
+bottom: 30px;
+right: 30px;
+background: #25D366;
+color: white;
+width: 60px;
+height: 60px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 28px;
+box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+z-index: 1000;
+transition: var(--transition);
+text-decoration: none;
+}
+
+.whatsapp-float:hover {
+transform: scale(1.1) rotate(5deg);
+}
+
+.whatsapp-float::before {
+content: 'Agendar';
+position: absolute;
+right: 70px;
+background: white;
+color: var(--color-text);
+padding: 8px 16px;
+border-radius: 20px;
+font-size: 0.75rem;
+font-weight: 600;
+opacity: 0;
+transition: opacity 0.3s ease;
+white-space: nowrap;
+box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.whatsapp-float:hover::before {
+opacity: 1;
+}
+
+/* Footer */
+footer {
+background: var(--color-text);
+color: white;
+text-align: center;
+padding: 60px 20px;
+}
+
+.social-links {
+display: flex;
+gap: 30px;
+justify-content: center;
+margin: 30px 0;
+font-size: 1.5rem;
+}
+
+.social-links a {
+color: white;
+transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+color: var(--color-gold);
+}
+
+.footer-info {
+color: rgba(255,255,255,0.6);
+font-size: 0.9rem;
+margin-top: 20px;
+}
+
+/* Responsividade Mobile */
+@media (max-width: 768px) {
+.section-padding {
+padding: 60px 0;
+}
+
+.bio-grid {
+grid-template-columns: 1fr;
+gap: 40px;
+}
+
+.bio-image {
+height: 400px;
+order: -1;
+}
+
+.diff-grid {
+grid-template-columns: 1fr;
+gap: 40px;
+}
+
+.gallery {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.whatsapp-float {
+width: 55px;
+height: 55px;
+font-size: 24px;
+bottom: 20px;
+right: 20px;
+}
+
+.btn-primary {
+width: 100%;
+justify-content: center;
+}
+}
+
+/* Efeito de loading suave */
+@media (prefers-reduced-motion: no-preference) {
+.service-card, .diff-item, .testimonial-card {
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+}
+</style>
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+<div class="hero-bg"></div>
+<div class="hero-content fade-in">
+<span class="subtitle" style="color: var(--color-gold-light);">Lash Design Premium</span>
+<h1>O olhar que você merece, a técnica que você confia.</h1>
+<p>Realçando a beleza natural de cada mulher através do olhar por Gabrielle.</p>
+<a <a href="https://wa.me/5511998396473?text=Olá!%20Gostaria%20de%20agendar%20minha%20transformação." class="btn-primary">
+Agendar minha transformação <i class="fas fa-arrow-right"></i>
+</a>
+</div>
+</section>
+
+<!-- Seção Bio/Autoridade -->
+<section class="bio-section section-padding" id="sobre">
+<div class="container">
+<div class="bio-grid">
+<div class="bio-image fade-in">
+<img src="file:///C:/Users/vinig/Downloads/WhatsApp%20Image%202026-04-09%20at%2014.48.17.jpeg" alt="Gabrielle especialista em cílios">
+</div>
+<div class="bio-content fade-in">
+<span class="subtitle">Sobre Gabrielle</span>
+<h2>Técnica e sensibilidade em cada fio</h2>
+<p>Com mais de 5 anos dedicados exclusivamente ao design de olhares, Gabrielle transformou sua paixão em arte. Especializada em técnicas russas e volume brasileiro, cada procedimento é realizado com máxima atenção à saúde dos fios naturais.</p>
+<p>Atendimento exclusivo e personalizado, onde cada cliente recebe uma análise completa do formato de olhos e estilo de vida para garantir não apenas beleza, mas durabilidade e conforto absoluto.</p>
+<div class="signature">Gabrielle Lash Designer</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Serviços -->
+<section class="services section-padding" id="servicos">
+<div class="container">
+<div class="text-center fade-in" style="text-align: center;">
+<span class="subtitle">Nossos Serviços</span>
+<h2>O Menu de Olhares</h2>
+</div>
+
+<div class="services-grid">
+<div class="service-card fade-in">
+<div class="service-icon">
+<i class="fas fa-eye"></i>
+</div>
+<h3>Fio a Fio</h3>
+<p>Técnica clássica que garante naturalidade absoluta. Cada extensão é aplicada individualmente para um resultado leve e elegante.</p>
+<span class="price">A partir de R$ 180</span>
+<br><br>
+<a href="https://wa.me/5511998396473?text=Olá!%20Gostaria%20de%20agendar%20Fio%20a%20Fio." class="btn-primary" style="padding: 12px 30px; font-size: 0.75rem;">Agendar</a>
+</div>
+
+<div class="service-card fade-in">
+<div class="service-icon">
+<i class="fas fa-feather-alt"></i>
+</div>
+<h3>Volume Russo</h3>
+<p>Fios ultrafinos em leques perfeitos criam um volume glamouroso mantendo a leveza. Ideal para quem busca impacto com sofisticação.</p>
+<span class="price">A partir de R$ 250</span>
+<br><br>
+<a href="https://wa.me/5511998396473?text=Olá!%20Gostaria%20de%20agendar%20Volume%20Russo." class="btn-primary" style="padding: 12px 30px; font-size: 0.75rem;">Agendar</a>
+</div>
+
+<div class="service-card fade-in">
+<div class="service-icon">
+<i class="fas fa-magic"></i>
+</div>
+<h3>Lash Lifting</h3>
+<p>Elevação natural dos cílios com curvatura perfeita e hidratação profunda. Resultado de "acordar pronta" que dura até 8 semanas.</p>
+<span class="price">A partir de R$ 120</span>
+<br><br>
+<a href="https://wa.me/5511998396473?text=Olá!%20Gostaria%20de%20agendar%20Lash%20Lifting." class="btn-primary" style="padding: 12px 30px; font-size: 0.75rem;">Agendar</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Diferenciais -->
+<section class="differentials section-padding">
+<div class="container">
+<span class="subtitle" style="text-align: center; display: block; color: var(--color-gold);">Por que escolher</span>
+<h2>Excelência em cada detalhe</h2>
+
+<div class="diff-grid">
+<div class="diff-item fade-in">
+<i class="fas fa-shield-alt"></i>
+<h3>Biossegurança</h3>
+<p>Protocolos rigorosos de esterilização e materiais descartáveis de alta qualidade.</p>
+</div>
+<div class="diff-item fade-in">
+<i class="fas fa-gem"></i>
+<h3>Materiais Premium</h3>
+<p>Fios hipoalergênicos importados, leves como pena e com curvatura perfeita.</p>
+</div>
+<div class="diff-item fade-in">
+<i class="fas fa-user-clock"></i>
+<h3>Atendimento Exclusivo</h3>
+<p>Ambiente privativo, atendimento individual e horário reservado só para você.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Prova Social -->
+<section class="testimonials section-padding" id="depoimentos">
+<div class="container">
+<span class="subtitle" style="text-align: center; display: block;">Depoimentos</span>
+<h2 style="text-align: center;">A experiência das clientes</h2>
+
+<div class="carousel">
+<div class="testimonial-card">
+<div class="stars">
+<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+</div>
+<p>"Nunca me senti tão confortável durante um procedimento. A Gabrielle tem um cuidado incrível e o resultado durou mais de um mês perfeito!"</p>
+<div class="client-name">— Mariana Silva</div>
+</div>
+
+<div class="testimonial-card">
+<div class="stars">
+<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+</div>
+<p>"Já experimentei várias profissionais, mas o volume russo da Gabrielle é outro nível. Natural, leve e exatamente o que eu queria."</p>
+<div class="client-name">— Ana Carolina</div>
+</div>
+
+<div class="testimonial-card">
+<div class="stars">
+<i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+</div>
+<p>"O espaço é um sonho, aconchegante e luxuoso. Saio de lá me sentindo renovada toda vez. Indico de olhos fechados!"</p>
+<div class="client-name">— Juliana Mendes</div>
+</div>
+</div>
+
+<div class="gallery fade-in">
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1512413914633-b5043f4041ea?ixlib=rb-4.0.3&w=400&q=80" alt="Antes e Depois">
+<div class="gallery-overlay">Volume Russo</div>
+</div>
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1582794543139-8ac92a9abf39?ixlib=rb-4.0.3&w=400&q=80" alt="Trabalho">
+<div class="gallery-overlay">Fio a Fio</div>
+</div>
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?ixlib=rb-4.0.3&w=400&q=80" alt="Detalhe">
+<div class="gallery-overlay">Lash Lifting</div>
+</div>
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?ixlib=rb-4.0.3&w=400&q=80" alt="Close">
+<div class="gallery-overlay">Manutenção</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="faq section-padding" id="faq">
+<div class="container">
+<span class="subtitle" style="text-align: center; display: block;">Tire suas dúvidas</span>
+<h2 style="text-align: center;">Perguntas Frequentes</h2>
+
+<div class="accordion">
+<div class="accordion-item active">
+<div class="accordion-header">
+<h3>Quanto tempo dura a extensão de cílios?</h3>
+<i class="fas fa-chevron-down accordion-icon"></i>
+</div>
+<div class="accordion-content">
+<p>Com a manutenção correta e respeitando o ciclo natural de queda dos cílios, o preenchimento dura em média 20 a 30 dias. Recomendamos a manutenção (touch) a cada 21 dias para manter o visual sempre perfeito.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">
+<h3>O procedimento prejudica os cílios naturais?</h3>
+<i class="fas fa-chevron-down accordion-icon"></i>
+</div>
+<div class="accordion-content">
+<p>Quando realizada com técnica correta e produtos de qualidade, a extensão não prejudica. Inclusive, trabalhamos com fios mais leves que os naturais e colas específicas que respeitam a estrutura do fio.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">
+<h3>Quais os cuidados pós-procedimento?</h3>
+<i class="fas fa-chevron-down accordion-icon"></i>
+</div>
+<div class="accordion-content">
+<p>Evitar água, vapor e calor excessivo nas primeiras 24h. Não usar máscara à prova d'água e evitar produtos à base de óleo na região dos olhos. Detalhamos todos os cuidados no dia do atendimento.</p>
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-header">
+<h3>Existe alguma contraindicação?</h3>
+<i class="fas fa-chevron-down accordion-icon"></i>
+</div>
+<div class="accordion-content">
+<p>É contraindicado para quem está em tratamento quimioterápico, possui alergia severa à cola de cianoacrilato (faremos um teste), ou tem infecções recentes na região ocular.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<div class="container">
+<h2 style="color: white; font-size: 2rem;">Gabrielle</h2>
+<p style="color: var(--color-gold); margin-bottom: 20px;">Lash Design Premium</p>
+
+<div class="social-links">
+<a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a href="#" aria-label="Email"><i class="far fa-envelope"></i></a>
+</div>
+
+<div class="footer-info">
+<p>Rua das Flores, 123 - Jardins, São Paulo/SP</p>
+<p>Atendimento com hora marcada</p>
+<p style="margin-top: 20px; font-size: 0.8rem;">&copy; 2024 Gabrielle Lash Design. Todos os direitos reservados.</p>
+</div>
+</div>
+</footer>
+
+<!-- Botão WhatsApp Flutuante -->
+<a href="https://wa.me/5511998396473?text=Olá!%20Gostaria%20de%20agendar%20meu%20horário%20para%20extensão%20de%20cílios."
+class="whatsapp-float"
+target="_blank"
+aria-label="Agendar pelo WhatsApp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Scripts -->
+<script>
+// Animação de entrada (Fade in)
+const observerOptions = {
+root: null,
+rootMargin: '0px',
+threshold: 0.1
+};
+
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add('visible');
+}
+});
+}, observerOptions);
+
+document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
+
+// Accordion FAQ
+document.querySelectorAll('.accordion-header').forEach(button => {
+button.addEventListener('click', () => {
+const item = button.parentElement;
+const isActive = item.classList.contains('active');
+
+// Fecha todos
+document.querySelectorAll('.accordion-item').forEach(acc => {
+acc.classList.remove('active');
+});
+
+// Abre o clicado se não estava ativo
+if (!isActive) {
+item.classList.add('active');
+}
+});
+});
+
+// Smooth scroll para links internos
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function (e) {
+e.preventDefault();
+const target = document.querySelector(this.getAttribute('href'));
+if (target) {
+target.scrollIntoView({
+behavior: 'smooth',
+block: 'start'
+});
+}
+});
+});
+
+// Efeito de header no scroll (opcional - pode adicionar um header fixo depois)
+let lastScroll = 0;
+window.addEventListener('scroll', () => {
+const currentScroll = window.pageYOffset;
+lastScroll = currentScroll;
+});
+</script>
+</body>
+</html>
